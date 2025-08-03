@@ -6,3 +6,4 @@ keys/
 venv/
 env/
 .venv/
+.env
